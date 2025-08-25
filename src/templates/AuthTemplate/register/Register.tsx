@@ -86,7 +86,7 @@ export default function Register() {
       toast.success(response?.data?.message || "Successfully toasted!");
 
       // Here you would typically send the data to your backend
-      console.log("Form submitted successfully:", response);
+      // console.log("Form submitted successfully:", response);
 
       navigate(LOGIN_PATH, { replace: true });
 

@@ -31,7 +31,7 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
       const token = localStorage.getItem("token");
       if (token) {
         const decoded = jwtDecode<DecodedTokenPayload>(token);
-        console.log("decoded", decoded);
+        // console.log("decoded", decoded);
         setLoginData(() => decoded);
       }
     } catch (err) {
@@ -48,7 +48,7 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
       const res = await axiosInstance.get(
         ADMIN_URLS.USER.GET_USER_PROFILE(loginData?._id)
       );
-      console.log("res", res);
+      // console.log("res", res);
       setFullUserData(res.data.data.user);
       // // console.log("userData", res.data);
     } catch (err) {

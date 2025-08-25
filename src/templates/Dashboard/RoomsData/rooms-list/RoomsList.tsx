@@ -67,7 +67,7 @@ export default function RoomsList() {
       const response = await axiosInstance.get(
         `${ADMIN_URLS.ROOM.GET_ALL_ROOMS}?page=${page + 1}&size=${rowsPerPage}`
       );
-      console.log(response.data.data.rooms);
+      // console.log(response.data.data.rooms);
 
       setRoomsList(response.data.data.rooms);
       setTotalCount(response.data.data.totalCount);
@@ -100,7 +100,7 @@ export default function RoomsList() {
       const response = await axiosInstance.get(ADMIN_URLS.ROOM.GET_ROOM(_id));
       setViewList(response.data.data.room);
     } catch (error) {
-      console.log(error);
+      // console.log(error);
     }
   };
 

@@ -51,7 +51,7 @@ const Home = () => {
         )
         .slice(0, 20);
       setAdsData(sortedRecentAds || []);
-      console.log(response);
+      // console.log(response);
     } catch (error) {
       console.error("Error fetching ads:", error);
     } finally {
@@ -83,7 +83,7 @@ const Home = () => {
       setFavoriteIds((prev) => [...prev, roomId]); //  Update state
       toast.success(response?.data?.message || "Room added to favorites.");
       refreshFavorites();
-      console.log(response);
+      // console.log(response);
     } catch (error: any) {
       toast.error(
         error.response?.data?.message || "Failed to add to favorites."

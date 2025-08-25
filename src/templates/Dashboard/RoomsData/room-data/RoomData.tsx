@@ -91,7 +91,7 @@ export default function RoomData() {
     try {
       setLoading(true);
       const response = await axiosInstance.get(ADMIN_URLS.ROOM.GET_ROOM(id));
-      console.log("fetch", response.data.data.room);
+      // console.log("fetch", response.data.data.room);
       const { images } = response.data.data.room;
 
       const { roomNumber, price, capacity, discount, facilities } =
@@ -138,7 +138,7 @@ export default function RoomData() {
           ADMIN_URLS.ROOM.UPDATE_ROOM(id),
           formData
         );
-        console.log(response);
+        // console.log(response);
         toast.success("Room updated successfully");
         navigate(-1);
       } else {
@@ -147,7 +147,7 @@ export default function RoomData() {
           ADMIN_URLS.ROOM.CREATE_ROOM,
           formData
         );
-        console.log("Form submitted successfully", response);
+        // console.log("Form submitted successfully", response);
         toast.success("Room created successfully");
         navigate(-1);
       }

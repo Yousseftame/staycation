@@ -125,7 +125,7 @@ export default function HeaderHomeXplore() {
 
         {/* capacity input */}
         <Typography component={"p"} variant="h5" mt={4}>
-          Number Of Persone
+          Select Amount
         </Typography>
         <Box component={"footer"} display={"flex"} gap={1} mt={1}>
           <Button

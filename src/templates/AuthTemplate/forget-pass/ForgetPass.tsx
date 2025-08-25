@@ -43,7 +43,7 @@ export default function ForgetPass() {
         };
 
         const { data } = await axios.request(options);
-        console.log({ data });
+        // console.log({ data });
 
         if (data.success) {
           toast.success(

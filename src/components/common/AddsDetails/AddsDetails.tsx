@@ -30,7 +30,7 @@ export default function AddsDetails({
     },
     [adItem?.createdBy]
   );
-  console.log("ad details", adItem);
+  // console.log("ad details", adItem);
   if (!adItem) return null;
 
   return (

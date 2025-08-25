@@ -29,7 +29,7 @@ import { isAxiosError } from "axios";
 export default function RoomDetails() {
   const { id } = useParams<string>();
   const { loginData } = useAuth();
-  console.log("Login Data:", loginData?.role);
+  // console.log("Login Data:", loginData?.role);
 
   const [rating, setRating] = useState<number | null>(4.5);
   const [message, setMessage] = useState("");
@@ -59,7 +59,7 @@ export default function RoomDetails() {
         PORTAL_URLS.ROOMS.GET_ROOM_DETAILS(id)
       );
       setRoom(res.data.data.room);
-      console.log("Room details:", res.data.data.room);
+      // console.log("Room details:", res.data.data.room);
     } catch (error) {
       console.error("Error fetching room details:", error);
     }
@@ -74,7 +74,7 @@ export default function RoomDetails() {
         PORTAL_URLS.ROOMS.ADD_ROOM_COMMENT(id),
         { comment }
       );
-      console.log(res);
+      // console.log(res);
       
       toast.success("Comment sent successfully");
       setComment(""); // امسح الـ input بعد الإرسال
@@ -87,7 +87,7 @@ export default function RoomDetails() {
   // ============= payment ===========
   const handlePaymentRoom = useCallback(
     async function (e: React.FormEvent<HTMLFormElement>) {
-      console.log("hello");
+      // console.log("hello");
       e.preventDefault();
       if (!loginData) {
         toast("You Must Login First");
